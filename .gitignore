@@ -1,0 +1,30 @@
+# Build and IDE artifacts
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# User-specific Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# NuGet
+packages/
+*.nupkg
+
+# Database and local runtime data
+App_Data/*.mdf
+App_Data/*.ldf
+Tt_MVC/App_Data/*.mdf
+Tt_MVC/App_Data/*.ldf
+
+# Duplicate nested copy kept out of source control
+Tt_MVC/

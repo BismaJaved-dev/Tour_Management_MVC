@@ -1,0 +1,47 @@
+@model Tt_MVC.Models.ContactForm
+@{
+    ViewBag.Title = "Contact Page";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Contact Us</h2>
+
+@if (ViewBag.Message != null)
+{
+    <div style="color:@(ViewBag.IsSuccess ? "green" : "red")">@ViewBag.Message</div>
+}
+
+@using (Html.BeginForm())
+{
+    @Html.LabelFor(m => m.Name)
+    @Html.TextBoxFor(m => m.Name)
+    @Html.ValidationMessageFor(m => m.Name)
+
+    <br />
+
+    @Html.LabelFor(m => m.Email)
+    @Html.TextBoxFor(m => m.Email)
+    @Html.ValidationMessageFor(m => m.Email)
+
+    <br />
+
+    @Html.LabelFor(m => m.Phone)
+    @Html.TextBoxFor(m => m.Phone)
+    @Html.ValidationMessageFor(m => m.Phone)
+
+    <br />
+
+    @Html.LabelFor(m => m.Subject)
+    @Html.TextBoxFor(m => m.Subject)
+    @Html.ValidationMessageFor(m => m.Subject)
+
+    <br />
+
+    @Html.LabelFor(m => m.Message)
+    @Html.TextAreaFor(m => m.Message)
+    @Html.ValidationMessageFor(m => m.Message)
+
+    <br />
+
+    <input type="submit" value="Submit" />
+}

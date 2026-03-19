@@ -1,0 +1,22 @@
+
+@model IEnumerable<Tt_MVC.Models.Booking>
+
+<h2>Your Bookings</h2>
+
+<table class="table">
+    <tr>
+        <th>Tour</th>
+        <th>User</th>
+        <th>Date</th>
+        <th>Persons</th>
+    </tr>
+@foreach (var booking in Model)
+{
+    <tr>
+        <td>@booking.TourName</td>
+        <td>@booking.UserName</td>
+        <td>@booking.BookingDate.ToShortDateString()</td>
+        <td>@booking.NoOfPersons</td>
+    </tr>
+}
+</table>

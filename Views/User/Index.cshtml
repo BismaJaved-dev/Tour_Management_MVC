@@ -1,0 +1,20 @@
+
+@model IEnumerable<Tt_MVC.Models.User>
+
+<h2>Registered Users</h2>
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Username</th>
+    </tr>
+@foreach (var user in Model)
+{
+    <tr>
+        <td>@user.Name</td>
+        <td>@user.Email</td>
+        <td>@user.Username</td>
+    </tr>
+}
+</table>

@@ -1,0 +1,23 @@
+@{
+    ViewBag.Title = "Payment Page";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Payment Details</h2>
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <div style="color:red">@ViewBag.ErrorMessage</div>
+}
+else
+{
+    <p><strong>Tour Package:</strong> @ViewBag.TourTitle</p>
+    <p><strong>Duration:</strong> @ViewBag.TourDuration</p>
+    <p><strong>Guests:</strong> @ViewBag.Guests</p>
+    <p><strong>Departure Date:</strong> @ViewBag.DepartureDate</p>
+    <p><strong>Total Price:</strong> $@ViewBag.TotalPrice</p>
+
+    <form method="post">
+        <button type="submit" @(ViewBag.DisablePayment ? "disabled" : "")>Pay Now</button>
+    </form>
+}
